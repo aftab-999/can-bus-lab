@@ -1,0 +1,4 @@
+10 / CAN BUS LAB
+Start with can-bus-lab-guide.pdf. Open code/README.md to build and test the lab.
+The 3-node circuit (PDF/PNG) is an untested example, not a circuit used by this
+code. See wiring-notes.txt for hardware limits and part sources.
